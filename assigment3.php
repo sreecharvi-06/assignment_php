@@ -33,17 +33,30 @@ greet("charvi");
 
 
 4 <?php
-
-
+$chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+$password = '';
+for ($i = 0; $i < 8; $i++) {
+    $password .= $chars[rand(0, strlen($chars) - 1)];
+}
+echo "Random Password: " . $password;
 ?>
 
 
-5 <?php 
-$radius = 2;
-$pi = 3.14;
-$area = $radius*$pi*$radius;
-echo "area is ".$area;
+
+5 <?php
+
+function areaOfCircle($radius) {
+    $pi = 3.14159;
+    return $pi * $radius * $radius;
+}
+
+
+$radius = 5;
+
+echo "Radius: " . $radius . "\n";
+echo "Area of Circle: " . areaOfCircle($radius);
 ?>
+
 
 
 6 <?php
